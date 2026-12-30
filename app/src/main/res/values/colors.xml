@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="batshield_bg">#FF06090F</color>
+    <color name="batshield_panel">#FF0E1420</color>
+    <color name="batshield_cyan">#FF22D3EE</color>
+</resources>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle outer cyan halo ring within 66dp safe zone -->
+    <path
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z"
+        android:strokeColor="#5522D3EE"
+        android:strokeWidth="1.2"
+        android:fillColor="#00000000" />
+    <!-- Drop shadow -->
+    <path
+        android:pathData="M54,27.5 L77.5,35.5 L75.5,58.5 C74.5,69.5 65.5,77.5 54,82.5 C42.5,77.5 33.5,69.5 32.5,58.5 L30.5,35.5 Z"
+        android:fillColor="#8802060B" />
+    <!-- Outer shield body -->
+    <path
+        android:pathData="M54,25.5 L77,33.5 L75,56.5 C74,67.5 65,75.5 54,80.5 C43,75.5 34,67.5 33,56.5 L31,33.5 Z"
+        android:fillColor="#FF0B5366"
+        android:strokeColor="#FF22D3EE"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round" />
+    <!-- Inner shield chamber -->
+    <path
+        android:pathData="M54,31.5 L71,37.5 L69.5,55.5 C68.8,63.5 62,70 54,74 C46,70 39.2,63.5 38.5,55.5 L37,37.5 Z"
+        android:fillColor="#FF092334"
+        android:strokeColor="#FF38BDF8"
+        android:strokeWidth="1.2"
+        android:strokeLineJoin="round" />
+    <!-- High-contrast lightning bolt -->
+    <path
+        android:pathData="M57,38 L45,54 L53,54 L49.5,68 L63,50 L55,50 Z"
+        android:fillColor="#FFE6FFFF"
+        android:strokeColor="#FFA5F3FC"
+        android:strokeWidth="1.0"
+        android:strokeLineJoin="round" />
+</vector>

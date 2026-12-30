@@ -1,0 +1,6 @@
+{
+  "name": "BATSHIELD",
+  "description": "Battery safety telemetry console with USB-C OTG serial, Wi-Fi TCP, simulation mode, MQ-2 gas dial, live trends, battery profiles, and saved reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
